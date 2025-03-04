@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/89c03636-e69c-4aa1-ac3c-58a7e73bdb60)
+![image](https://github.com/user-attachments/assets/03ee7205-7132-4765-9ff7-e3321be15928)
 План разработки
 Анализ рисков- у конкурентов может быть лучше нейросеть, нехватка ресурсов для хорошей нейросети
 График плана
